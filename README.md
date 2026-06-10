@@ -169,20 +169,7 @@ We welcome contributions! Whether you're a farmer, developer, or enthusiast, you
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
----
-
-## 📞 Contact
-
-- Email: arjunsanthosh10604@gmail.com
-- Project Link: https://github.com/arjun0604/PocketFarm 
-=======
-
-## 📞 Contact
-
-- **Email**: arjunsanthosh10604@gmail.com
-- **Project Link**: https://github.com/arjun0604/PocketFarm
-
----
+ 
 
 <div align="center">
 </div> 
